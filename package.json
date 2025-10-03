@@ -1,0 +1,19 @@
+{
+  "name": "checkpoint",
+  "version": "1.0.0",
+  "description": "todo lista em react",
+  "main": "index.js",
+  "scripts": {
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Pedro-0101/minicurso-react-magico.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Pedro-0101/minicurso-react-magico/issues"
+  },
+  "homepage": "https://github.com/Pedro-0101/minicurso-react-magico#readme"
+}
