@@ -44,11 +44,13 @@ function TodoList(){
 
     return (
         <div className='todo-list'>
+            <div className='gpCriartask'>
+                <input className='taskText' value={text} onChange={e => setText(e.target.value)}/>
+                <button className='addButton' onClick={() => addTask(text)}>Criar tarefa</button>
+            </div>
             {task.map(task => (
                 <TodoItem key={task.id} task={task} deleteTask={deleteTask} toggleCompleted={toggleCompleted}/>
             ))}
-            <input value={text} onChange={e => setText(e.target.value)}/>
-            <button onClick={() => addTask(text)}>Add</button>
         </div>
     );
 }
